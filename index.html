@@ -119,6 +119,17 @@ nav .tabs.right{justify-content:flex-end;margin:0}
 .social h3{color:var(--olive);font-size:.95rem;letter-spacing:.04em;margin:0 0 18px}
 .social .icons{display:flex;justify-content:center;gap:16px}
 .social svg{width:34px;height:34px;display:block}
+
+/* research projects */
+.proj{margin-bottom:16px}
+.proj .ph{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.proj .ph h3{margin:0;font-size:1.12rem}
+.proj p{color:var(--ink);opacity:.85}
+.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin-top:14px}
+.mini div{background:var(--olive-soft);border-radius:10px;padding:10px 12px}
+.mini b{display:block;font:700 1.25rem var(--display);color:var(--olive);line-height:1.1}
+.mini span{font-size:.82rem;color:var(--mute)}
+h3.also{font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);margin:26px 0 10px}
 </style>
 </head>
 <body>
@@ -223,28 +234,47 @@ nav .tabs.right{justify-content:flex-end;margin:0}
 
 <!-- RESEARCH -->
 <section class="view" id="research"><div class="wrap">
-  <h2>Research highlights</h2>
-  <p class="sub">Selected results from my PhD work.</p>
+  <h2>Research</h2>
+  <p class="sub">My dissertation, <i>Beyond a Single Reference: Quantifying Reference Bias and Building a Pangenome to
+  Capture Soybean Genomic Diversity</i>, asks how much soybean genetics depends on the one reference genome everyone
+  uses, and how to reduce that dependence. It moves from diagnosing reference bias, to measuring what it does to trait
+  discovery, to building a framework that reduces it.</p>
+
+  <div class="proj card">
+    <div class="ph"><h3>1 · How the reference genome changes what we find</h3><span class="tag">Manuscript, <i>The Plant Journal</i></span></div>
+    <p>I aligned deep whole-genome sequencing of the 41 SoyNAM founder lines to three versions of the Williams 82
+    reference and called SNPs and structural variants (SVs) with an ensemble of five callers. The older, fragmented
+    assembly produced thousands of extra SVs, largely from assembly gaps and mis-assemblies, and distorted one widely
+    used relatedness estimator, while population structure and heritability held up.</p>
+    <div class="mini"><div><b>~35%</b><span>more SVs called against the older assembly</span></div><div><b>8,649 vs 31</b><span>SVs overlapping assembly gaps (old vs new)</span></div><div><b>0.76 vs 0.995</b><span>KING relatedness agreement (old vs new pair)</span></div><div><b>440</b><span>heritability estimates (40 traits × 11 marker sets)</span></div></div>
+  </div>
+
+  <div class="proj card">
+    <div class="ph"><h3>2 · Does the reference change GWAS results?</h3><span class="tag">In progress</span></div>
+    <p>Across 1,419 GWAS runs (43 traits, 11 marker sets, 3 models), I tested whether reference choice changes which
+    loci are found. It does: most significant SVs were found against only one assembly. The main cause was not missing
+    variants but the same physical variant being genotyped differently against different references. Holding genotypes
+    constant restored agreement, which gives a practical filter for choosing candidate SVs.</p>
+    <div class="mini"><div><b>20 of 36</b><span>traits detected against all three assemblies</span></div><div><b>80.8%</b><span>significant SV clusters found in only one assembly</span></div><div><b>16.7% → 81%</b><span>cross-assembly agreement once genotypes were held constant</span></div></div>
+  </div>
+
+  <div class="proj card">
+    <div class="ph"><h3>3 · Building the soybean pangenome</h3><span class="tag">In progress · DOE JGI</span></div>
+    <p>I lead the analysis side of a long-read pangenome of the USDA Soybean Germplasm Collection with the DOE Joint
+    Genome Institute. I designed the selection of a 391-line panel from SNP data and nominations from breeders and
+    scientists at many institutions, and built the assembly-to-graph pipeline on a 21-genome pilot, comparing a
+    reference-free (PGGB) and a reference-guided (Minigraph-Cactus) graph against assembly-based variant calls.</p>
+    <div class="mini"><div><b>391</b><span>accessions from 40 countries</span></div><div><b>99.3%</b><span>of the collection's genetic diversity space covered</span></div><div><b>21</b><span>chromosome-scale genomes in the pilot, BUSCO ≥ 99.58%</span></div><div><b>10.45 M</b><span>variant records in the pilot graph</span></div></div>
+  </div>
+
+  <h3 class="also">Also</h3>
   <div class="grid">
-    <div class="card"><div class="stat">400+</div><h3>Soybean pangenome</h3>
-      <p>Lead the project and helped select more than half of the lines in the core panel that represents the
-      species' diversity. Validated 23 high-quality genome assemblies for the panel.</p></div>
-    <div class="card"><div class="stat">+8%</div><h3>Pangenome-graph methods</h3>
-      <p>Built and compared two pangenome-graph methods across 21 genomes. PGGB captured 8% more variants than
-      Minigraph-Cactus (BUSCO 99.7%).</p></div>
-    <div class="card"><div class="stat">~26%</div><h3>Reference genome quality</h3>
-      <p>Showed that an outdated reference inflated structural-variant calls by about 26% and nearly doubled
-      duplication calls across 41 genomes, while population-level conclusions held (Procrustes r ≥ 0.99).</p></div>
-    <div class="card"><div class="stat">17 → 4</div><h3>Robust GWAS</h3>
-      <p>Ran GWAS and heritability estimation on 40+ traits. A 27-scenario robustness test (3 references × 3
-      marker sets × 3 models) narrowed 17 significant structural variants to 4 credible loci and flagged 9 as
-      genotyping artifacts.</p></div>
     <div class="card"><div class="stat">G×E</div><h3>Genomic prediction</h3>
-      <p>Genomic prediction models (GBLUP/rrBLUP, mixed linear models) that combine genotypes with
-      multi-environment phenotypes, with accuracy assessed by cross-validation.</p></div>
+      <p>GBLUP/rrBLUP and mixed models that combine genotypes with multi-environment phenotypes, assessed by
+      cross-validation.</p></div>
     <div class="card"><div class="stat">900+</div><h3>RNA-seq for annotation</h3>
-      <p>Generated and analysed RNA-seq from more than 900 soybean tissue samples, from experimental design
-      to differential expression, to support pangenome gene annotation.</p></div>
+      <p>RNA-seq from more than 900 soybean tissue samples, from experimental design to differential expression, to
+      support pangenome gene annotation.</p></div>
   </div>
 </div></section>
 
