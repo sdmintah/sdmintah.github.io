@@ -104,6 +104,14 @@ h2{font-family:var(--display);font-size:2rem;margin:0 0 6px}
 .pubs .m{color:var(--mute);font-size:.9rem}
 .tag{font-size:.75rem;font-weight:700;padding:2px 8px;border-radius:6px;background:var(--olive-soft);color:var(--olive);margin-left:6px;white-space:nowrap}
 .note{color:var(--mute);font-size:.92rem;margin:22px 0 10px}
+.rows{list-style:none;margin:0;padding:0;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.rows li{display:grid;grid-template-columns:150px 1fr;gap:18px;padding:14px 18px;border-top:1px solid var(--line)}
+.rows li:first-child{border-top:0}
+.rows li:hover{background:rgba(236,238,223,.45)}
+.rows .rw{color:var(--olive);font-weight:600;font-size:.88rem;padding-top:2px}
+.rows .rt{font-weight:600}
+.rows .rd{color:var(--mute);font-size:.93rem;margin-top:2px}
+@media (max-width:640px){.rows li{grid-template-columns:1fr;gap:2px}}
 h3.sec{font-family:var(--display);font-size:1.3rem;margin:34px 0 14px;padding-bottom:6px;border-bottom:1px solid var(--line)}
 h3.sec:first-of-type{margin-top:10px}
 .abs{margin-top:10px}
@@ -334,22 +342,29 @@ h3.also{font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:var(
     <li><span class="t">Exploring genetic variability in robusta coffee (<i>Coffea canephora</i>) for berry and bean attributes.</span><br>
       <span class="m">Akpertey, A., Anokye, E., &amp; Adu-Gyamfi, P. K. K. (2026). <i>Journal of Crop Improvement</i>. <a href="https://doi.org/10.1080/15427528.2026.2707469">doi:10.1080/15427528.2026.2707469</a></span></li>
   </ul>
-  <h3 class="sec">Talks, awards &amp; community engagement</h3>
-  <div class="grid">
-    <div class="card"><h3>Talks</h3>
-      <p><b>Invited talk, PAG34 (Jan 2027) and ICLGG (Dec 2026):</b> The Soybean Pangenome Project: progress and
-      the case for moving beyond a single reference.</p>
-      <p style="margin-top:8px"><b>Soybean Breeders' Workshop (2025, 2026):</b> reference genome updates and
-      structural-variant discovery; structural variants in GWAS models.</p></div>
-    <div class="card"><h3>Awards</h3>
-      <p>ICLGG 2026 Travel Award (Dec 2026)<br>
-      2nd place, Livestock &amp; Animal Systems, CDA Digital Agriculture Hackathon (Nov 2026)<br>
-      Conference Travel Funding Award ($1,000), Informatics PhD Program, UIUC (Fall 2026)</p></div>
-    <div class="card"><h3>Mentorship &amp; outreach</h3>
-      <p>Mentee, Bayer B4U Mentorship Program (2026 cohort)<br>
-      Mentor, Illinois Science and Technology Coalition Mentor Matching Engine (2024–2026)<br>
-      Presenter, Engineering Open House, Center for Digital Agriculture, UIUC (April 2024)</p></div>
-  </div>
+  <h3 class="sec">Talks</h3>
+  <ul class="rows">
+    <li><div class="rw">Jan 2027</div><div><div class="rt">Plant and Animal Genome Conference (PAG)</div><div class="rd">The Soybean Pangenome Project: Progress and the Case for Moving Beyond a Single Reference</div></div></li>
+    <li><div class="rw">Dec 2026</div><div><div class="rt">International Conference on Legume Genetics and Genomics (ICLGG)<span class="tag">Invited talk</span></div><div class="rd">The Soybean Pangenome Project: Progress and the Case for Moving Beyond a Single Reference</div></div></li>
+    <li><div class="rw">Feb 2025 &amp; 2026</div><div><div class="rt">Soybean Breeders’ Workshop</div><div class="rd">Major impacts of reference genome updates on structural variant discovery and diversity inference in soybeans.<br>Incorporating structural variants into GWAS models to detect novel loci and enhance heritability estimates.</div></div></li>
+    <li><div class="rw">Aug 2024</div><div><div class="rt">Plant Sciences Symposium</div><div class="rd">Exploring the genetic diversity in soybeans: the path to developing a comprehensive soybean pangenome.</div></div></li>
+  </ul>
+
+  <h3 class="sec">Awards</h3>
+  <ul class="rows">
+    <li><div class="rw">Dec 2026</div><div><div class="rt">ICLGG 2026 Travel Award</div><div class="rd">12th International Conference on Legume Genetics and Genomics</div></div></li>
+    <li><div class="rw">Nov 2026</div><div><div class="rt">2nd place, Livestock &amp; Animal Systems</div><div class="rd">CDA Precision &amp; Digital Agriculture Hackathon (HerdStart)</div></div></li>
+    <li><div class="rw">Fall 2026</div><div><div class="rt">Conference Travel Funding Award ($1,000)</div><div class="rd">Informatics PhD Program, UIUC</div></div></li>
+  </ul>
+
+  <h3 class="sec">Community engagement</h3>
+  <ul class="rows">
+    <li><div class="rw">2026</div><div><div class="rt">Mentee, Bayer B4U Mentorship Program</div><div class="rd">2026 cohort</div></div></li>
+    <li><div class="rw">Aug 2026</div><div><div class="rt">Connections Team Co-Lead, StoneCreek Church Back to School Campaign</div><div class="rd">Area leader for a Back to School Bash: directed and briefed volunteers and was the point person during the event.</div></div></li>
+    <li><div class="rw">Jul 2024 – present</div><div><div class="rt">Mentor, Illinois Science and Technology Coalition</div><div class="rd">Mentor Matching Engine: guiding students on research skills, data analysis and STEM careers.</div></div></li>
+    <li><div class="rw">Apr 2024</div><div><div class="rt">Presenter, Engineering Open House</div><div class="rd">Center for Digital Agriculture, UIUC: explained digital agriculture and data science to non-technical audiences.</div></div></li>
+    <li><div class="rw">Sep 2023</div><div><div class="rt">Volunteer, Crop Sciences Harvest Open House</div><div class="rd">UIUC public outreach on crop science research and food systems.</div></div></li>
+  </ul>
 </div></section>
 
 </main>
