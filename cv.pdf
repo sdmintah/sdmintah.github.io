@@ -16,7 +16,7 @@ endobj
 << /Type /Pages /Kids [12 0 R 21 0 R 23 0 R] /Count 3 >>
 endobj
 6 0 obj
-<< /Length 7533 >>
+<< /Length 7417 >>
 stream
 BT 0 0 0 rg /F2 16.0 Tf 229.55 722.00 Td (Samuel Darko Mintah) Tj ET
 BT 0.02 0.39 0.76 rg /F1 11.0 Tf 166.70 707.80 Td (smintah2@illinois.edu) Tj ET
@@ -48,58 +48,57 @@ BT 0 0 0 rg /F1 11.0 Tf 74.00 531.20 Td (germplasm to capture genome-wide struct
 BT 0 0 0 rg /F1 11.0 Tf 74.00 518.00 Td (lines in the core panel.) Tj ET
 BT 0 0 0 rg /F1 11.0 Tf 61.00 544.40 Td (•) Tj ET
 BT 0 0 0 rg /F1 11.0 Tf 74.00 504.80 Td (Conduct genome assembly and structural/functional annotation, including repeat annotation and gene model) Tj ET
-BT 0 0 0 rg /F1 11.0 Tf 74.00 491.60 Td (prediction, producing chromosome-scale reference genomes for soybean cultivars Pershing and Essex) Tj ET
-BT 0 0 0 rg /F1 11.0 Tf 74.00 478.40 Td (\(scaffold N50 above 51 Mb; about 49,400 protein-coding genes each\), published in ) Tj ET
-BT 0.02 0.39 0.76 rg /F3 11.0 Tf 443.05 478.40 Td (The Plant Genome) Tj ET
-0.02 0.39 0.76 RG 0.5 w 443.05 476.90 m 525.54 476.90 l S
-BT 0 0 0 rg /F1 11.0 Tf 525.54 478.40 Td () Tj ET
-BT 0 0 0 rg /F1 11.0 Tf 74.00 465.20 Td (\(2026\).) Tj ET
+BT 0 0 0 rg /F1 11.0 Tf 74.00 491.60 Td (prediction, producing chromosome-scale reference genomes for soybean cultivars Pershing and Essex,) Tj ET
+BT 0 0 0 rg /F1 11.0 Tf 74.00 478.40 Td (published in ) Tj ET
+BT 0.02 0.39 0.76 rg /F3 11.0 Tf 130.84 478.40 Td (The Plant Genome) Tj ET
+0.02 0.39 0.76 RG 0.5 w 130.84 476.90 m 213.33 476.90 l S
+BT 0 0 0 rg /F1 11.0 Tf 213.33 478.40 Td ( \(2026\).) Tj ET
 BT 0 0 0 rg /F1 11.0 Tf 61.00 504.80 Td (•) Tj ET
-BT 0 0 0 rg /F1 11.0 Tf 74.00 452.00 Td (Evaluated three reference genome assemblies on 41 soybean genomes, measuring how reference choice) Tj ET
-BT 0 0 0 rg /F1 11.0 Tf 74.00 438.80 Td (affects variant discovery, relatedness, population structure and heritability.) Tj ET
-BT 0 0 0 rg /F1 11.0 Tf 61.00 452.00 Td (•) Tj ET
-BT 0 0 0 rg /F1 11.0 Tf 74.00 425.60 Td (Evaluate 1,419 genome-wide association \(GWAS\) analyses \(43 traits, 11 marker sets, 3 models\) and 440) Tj ET
-BT 0 0 0 rg /F1 11.0 Tf 74.00 412.40 Td (heritability estimates to test how the choice of reference genome changes which loci are found.) Tj ET
-BT 0 0 0 rg /F1 11.0 Tf 61.00 425.60 Td (•) Tj ET
-BT 0 0 0 rg /F1 11.0 Tf 74.00 399.20 Td (Integrate genotypic and phenotypic datasets to evaluate genotype-by-environment interactions and trait) Tj ET
-BT 0 0 0 rg /F1 11.0 Tf 74.00 386.00 Td (performance across environments.) Tj ET
-BT 0 0 0 rg /F1 11.0 Tf 61.00 399.20 Td (•) Tj ET
-BT 0 0 0 rg /F1 11.0 Tf 74.00 372.80 Td (Design reproducible R \(tidyverse, data.table\) and Python \(pandas, scikit-learn\) pipelines on HPC) Tj ET
-BT 0 0 0 rg /F1 11.0 Tf 74.00 359.60 Td (\(Linux/Bash, Docker\) for population-scale sequencing data, including SNP, structural variant \(SV\) and) Tj ET
-BT 0 0 0 rg /F1 11.0 Tf 74.00 346.40 Td (presence/absence variation \(PAV\) detection and integration.) Tj ET
-BT 0 0 0 rg /F1 11.0 Tf 61.00 372.80 Td (•) Tj ET
-BT 0 0 0 rg /F1 11.0 Tf 74.00 333.20 Td (Collaborate with partners at 20+ institutions, including the DOE Joint Genome Institute, HudsonAlpha, the) Tj ET
-BT 0 0 0 rg /F1 11.0 Tf 74.00 320.00 Td (Danforth Center, USDA-ARS, and breeders in Africa, Canada, and Korea, translating biological questions) Tj ET
-BT 0 0 0 rg /F1 11.0 Tf 74.00 306.80 Td (into scalable computational workflows.) Tj ET
-BT 0 0 0 rg /F1 11.0 Tf 61.00 333.20 Td (•) Tj ET
-BT 0 0 0 rg /F1 11.0 Tf 74.00 293.60 Td (Generate and analyze RNA-seq data from 900+ soybean tissue samples, from experimental design through) Tj ET
-BT 0 0 0 rg /F1 11.0 Tf 74.00 280.40 Td (differential expression, to support pangenome gene annotation.) Tj ET
-BT 0 0 0 rg /F1 11.0 Tf 61.00 293.60 Td (•) Tj ET
-BT 0 0 0 rg /F1 11.0 Tf 74.00 267.20 Td (Conduct comparative genomics and phylogenetic analyses of ) Tj ET
-BT 0 0 0 rg /F3 11.0 Tf 346.21 267.20 Td (Calonectria ilicicola) Tj ET
-BT 0 0 0 rg /F1 11.0 Tf 437.57 267.20 Td (, the red crown rot) Tj ET
-BT 0 0 0 rg /F1 11.0 Tf 74.00 254.00 Td (pathogen, using whole-genome sequences of 123 isolates to study its genetic diversity and spread across the) Tj ET
-BT 0 0 0 rg /F1 11.0 Tf 74.00 240.80 Td (US Midwest.) Tj ET
-BT 0 0 0 rg /F1 11.0 Tf 61.00 267.20 Td (•) Tj ET
-BT 0 0 0 rg /F2 11.0 Tf 54.00 222.60 Td (Graduate Research Assistant) Tj ET
-BT 0 0 0 rg /F2 11.0 Tf 430.27 222.60 Td (August 2022 – August 2023) Tj ET
-BT 0 0 0 rg /F3 11.0 Tf 54.00 209.40 Td (Department of Crop Sciences, University of Illinois Urbana-Champaign) Tj ET
-BT 0 0 0 rg /F1 11.0 Tf 74.00 196.20 Td (Conducted functional genomics and disease phenotyping experiments \(Sclerotinia stem rot, red crown rot,) Tj ET
-BT 0 0 0 rg /F1 11.0 Tf 74.00 183.00 Td (sudden death syndrome\) to evaluate soybean resistance to major pathogens.) Tj ET
-BT 0 0 0 rg /F1 11.0 Tf 61.00 196.20 Td (•) Tj ET
-BT 0 0 0 rg /F1 11.0 Tf 74.00 169.80 Td (Identified genomic regions and candidate genes associated with disease resistance and yield-related traits.) Tj ET
+BT 0 0 0 rg /F1 11.0 Tf 74.00 465.20 Td (Evaluated three reference genome assemblies on 41 soybean genomes, measuring how reference choice) Tj ET
+BT 0 0 0 rg /F1 11.0 Tf 74.00 452.00 Td (affects variant discovery, relatedness, population structure and heritability.) Tj ET
+BT 0 0 0 rg /F1 11.0 Tf 61.00 465.20 Td (•) Tj ET
+BT 0 0 0 rg /F1 11.0 Tf 74.00 438.80 Td (Evaluate 1,419 genome-wide association \(GWAS\) analyses \(43 traits, 11 marker sets, 3 models\) and 440) Tj ET
+BT 0 0 0 rg /F1 11.0 Tf 74.00 425.60 Td (heritability estimates to test how the choice of reference genome changes which loci are found.) Tj ET
+BT 0 0 0 rg /F1 11.0 Tf 61.00 438.80 Td (•) Tj ET
+BT 0 0 0 rg /F1 11.0 Tf 74.00 412.40 Td (Integrate genotypic and phenotypic datasets to evaluate genotype-by-environment interactions and trait) Tj ET
+BT 0 0 0 rg /F1 11.0 Tf 74.00 399.20 Td (performance across environments.) Tj ET
+BT 0 0 0 rg /F1 11.0 Tf 61.00 412.40 Td (•) Tj ET
+BT 0 0 0 rg /F1 11.0 Tf 74.00 386.00 Td (Design reproducible R \(tidyverse, data.table\) and Python \(pandas, scikit-learn\) pipelines on HPC) Tj ET
+BT 0 0 0 rg /F1 11.0 Tf 74.00 372.80 Td (\(Linux/Bash, Docker\) for population-scale sequencing data, including SNP, structural variant \(SV\) and) Tj ET
+BT 0 0 0 rg /F1 11.0 Tf 74.00 359.60 Td (presence/absence variation \(PAV\) detection and integration.) Tj ET
+BT 0 0 0 rg /F1 11.0 Tf 61.00 386.00 Td (•) Tj ET
+BT 0 0 0 rg /F1 11.0 Tf 74.00 346.40 Td (Collaborate with partners at 20+ institutions, including the DOE Joint Genome Institute, HudsonAlpha, the) Tj ET
+BT 0 0 0 rg /F1 11.0 Tf 74.00 333.20 Td (Danforth Center, USDA-ARS, and breeders in Africa, Canada, and Korea, translating biological questions) Tj ET
+BT 0 0 0 rg /F1 11.0 Tf 74.00 320.00 Td (into scalable computational workflows.) Tj ET
+BT 0 0 0 rg /F1 11.0 Tf 61.00 346.40 Td (•) Tj ET
+BT 0 0 0 rg /F1 11.0 Tf 74.00 306.80 Td (Generate and analyze RNA-seq data from 900+ soybean tissue samples, from experimental design through) Tj ET
+BT 0 0 0 rg /F1 11.0 Tf 74.00 293.60 Td (differential expression, to support pangenome gene annotation.) Tj ET
+BT 0 0 0 rg /F1 11.0 Tf 61.00 306.80 Td (•) Tj ET
+BT 0 0 0 rg /F1 11.0 Tf 74.00 280.40 Td (Conduct comparative genomics and phylogenetic analyses of ) Tj ET
+BT 0 0 0 rg /F3 11.0 Tf 346.21 280.40 Td (Calonectria ilicicola) Tj ET
+BT 0 0 0 rg /F1 11.0 Tf 437.57 280.40 Td (, the red crown rot) Tj ET
+BT 0 0 0 rg /F1 11.0 Tf 74.00 267.20 Td (pathogen, using whole-genome sequences of 123 isolates to study its genetic diversity and spread across the) Tj ET
+BT 0 0 0 rg /F1 11.0 Tf 74.00 254.00 Td (US Midwest.) Tj ET
+BT 0 0 0 rg /F1 11.0 Tf 61.00 280.40 Td (•) Tj ET
+BT 0 0 0 rg /F2 11.0 Tf 54.00 235.80 Td (Graduate Research Assistant) Tj ET
+BT 0 0 0 rg /F2 11.0 Tf 430.27 235.80 Td (August 2022 – August 2023) Tj ET
+BT 0 0 0 rg /F3 11.0 Tf 54.00 222.60 Td (Department of Crop Sciences, University of Illinois Urbana-Champaign) Tj ET
+BT 0 0 0 rg /F1 11.0 Tf 74.00 209.40 Td (Conducted functional genomics and disease phenotyping experiments \(Sclerotinia stem rot, red crown rot,) Tj ET
+BT 0 0 0 rg /F1 11.0 Tf 74.00 196.20 Td (sudden death syndrome\) to evaluate soybean resistance to major pathogens.) Tj ET
+BT 0 0 0 rg /F1 11.0 Tf 61.00 209.40 Td (•) Tj ET
+BT 0 0 0 rg /F1 11.0 Tf 74.00 183.00 Td (Identified genomic regions and candidate genes associated with disease resistance and yield-related traits.) Tj ET
+BT 0 0 0 rg /F1 11.0 Tf 61.00 183.00 Td (•) Tj ET
+BT 0 0 0 rg /F1 11.0 Tf 74.00 169.80 Td (Performed pathogen isolation, culturing and characterization, and prepared DNA for sequencing.) Tj ET
 BT 0 0 0 rg /F1 11.0 Tf 61.00 169.80 Td (•) Tj ET
-BT 0 0 0 rg /F1 11.0 Tf 74.00 156.60 Td (Performed pathogen isolation, culturing and characterization, and prepared DNA for sequencing.) Tj ET
-BT 0 0 0 rg /F1 11.0 Tf 61.00 156.60 Td (•) Tj ET
-BT 0 0 0 rg /F2 11.0 Tf 54.00 138.40 Td (National Service Personnel) Tj ET
-BT 0 0 0 rg /F2 11.0 Tf 425.39 138.40 Td (October 2020 – August 2021) Tj ET
-BT 0 0 0 rg /F3 11.0 Tf 54.00 125.20 Td (Cocoa Research Institute of Ghana – New Tafo, Akim | Mycology field and laboratory – Plant Pathology Division) Tj ET
-BT 0 0 0 rg /F1 11.0 Tf 74.00 112.00 Td (Conducted pre-registration field trials and laboratory assays evaluating candidate fungicides against cocoa) Tj ET
-BT 0 0 0 rg /F1 11.0 Tf 74.00 98.80 Td (and coffee diseases, generating data to support product approval for marketing.) Tj ET
-BT 0 0 0 rg /F1 11.0 Tf 61.00 112.00 Td (•) Tj ET
-BT 0 0 0 rg /F1 11.0 Tf 74.00 85.60 Td (Assessed disease incidence, severity and variety performance in cocoa and coffee trials, analyzing treatment) Tj ET
-BT 0 0 0 rg /F1 11.0 Tf 74.00 72.40 Td (effects and disease progression to support management recommendations.) Tj ET
-BT 0 0 0 rg /F1 11.0 Tf 61.00 85.60 Td (•) Tj ET
+BT 0 0 0 rg /F2 11.0 Tf 54.00 151.60 Td (National Service Personnel) Tj ET
+BT 0 0 0 rg /F2 11.0 Tf 425.39 151.60 Td (October 2020 – August 2021) Tj ET
+BT 0 0 0 rg /F3 11.0 Tf 54.00 138.40 Td (Cocoa Research Institute of Ghana – New Tafo, Akim | Mycology field and laboratory – Plant Pathology Division) Tj ET
+BT 0 0 0 rg /F1 11.0 Tf 74.00 125.20 Td (Conducted pre-registration field trials and laboratory assays evaluating candidate fungicides against cocoa) Tj ET
+BT 0 0 0 rg /F1 11.0 Tf 74.00 112.00 Td (and coffee diseases, generating data to support product approval for marketing.) Tj ET
+BT 0 0 0 rg /F1 11.0 Tf 61.00 125.20 Td (•) Tj ET
+BT 0 0 0 rg /F1 11.0 Tf 74.00 98.80 Td (Assessed disease incidence, severity and variety performance in cocoa and coffee trials, analyzing treatment) Tj ET
+BT 0 0 0 rg /F1 11.0 Tf 74.00 85.60 Td (effects and disease progression to support management recommendations.) Tj ET
+BT 0 0 0 rg /F1 11.0 Tf 61.00 98.80 Td (•) Tj ET
 endstream
 endobj
 7 0 obj
@@ -115,7 +114,7 @@ endobj
 << /Type /Annot /Subtype /Link /Rect [412.30 705.30 445.30 716.60] /Border [0 0 0] /A << /S /URI /URI (https://github.com/sdmintah) >> >>
 endobj
 11 0 obj
-<< /Type /Annot /Subtype /Link /Rect [443.05 475.90 525.54 487.20] /Border [0 0 0] /A << /S /URI /URI (https://doi.org/10.1002/tpg2.70347) >> >>
+<< /Type /Annot /Subtype /Link /Rect [130.84 475.90 213.33 487.20] /Border [0 0 0] /A << /S /URI /URI (https://doi.org/10.1002/tpg2.70347) >> >>
 endobj
 12 0 obj
 << /Type /Page /Parent 5 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R /F4 4 0 R >> >> /Contents 6 0 R /Annots [7 0 R 8 0 R 9 0 R 10 0 R 11 0 R] >>
@@ -320,27 +319,27 @@ xref
 0000000312 00000 n 
 0000000416 00000 n 
 0000000488 00000 n 
-0000008073 00000 n 
-0000008227 00000 n 
-0000008410 00000 n 
-0000008562 00000 n 
-0000008716 00000 n 
-0000008877 00000 n 
-0000009076 00000 n 
-0000017001 00000 n 
-0000017165 00000 n 
-0000017329 00000 n 
-0000017490 00000 n 
-0000017658 00000 n 
-0000017819 00000 n 
-0000017981 00000 n 
-0000018152 00000 n 
-0000018369 00000 n 
-0000023026 00000 n 
-0000023195 00000 n 
-0000023281 00000 n 
+0000007957 00000 n 
+0000008111 00000 n 
+0000008294 00000 n 
+0000008446 00000 n 
+0000008600 00000 n 
+0000008761 00000 n 
+0000008960 00000 n 
+0000016885 00000 n 
+0000017049 00000 n 
+0000017213 00000 n 
+0000017374 00000 n 
+0000017542 00000 n 
+0000017703 00000 n 
+0000017865 00000 n 
+0000018036 00000 n 
+0000018253 00000 n 
+0000022910 00000 n 
+0000023079 00000 n 
+0000023165 00000 n 
 trailer
 << /Size 26 /Root 25 0 R /Info 24 0 R >>
 startxref
-23331
+23215
 %%EOF
