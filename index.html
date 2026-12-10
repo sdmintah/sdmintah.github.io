@@ -104,6 +104,13 @@ h2{font-family:var(--display);font-size:2rem;margin:0 0 6px}
 .pubs .m{color:var(--mute);font-size:.9rem}
 .tag{font-size:.75rem;font-weight:700;padding:2px 8px;border-radius:6px;background:var(--olive-soft);color:var(--olive);margin-left:6px;white-space:nowrap}
 .note{color:var(--mute);font-size:.92rem;margin:22px 0 10px}
+h3.sec{font-family:var(--display);font-size:1.3rem;margin:34px 0 14px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+h3.sec:first-of-type{margin-top:10px}
+.abs{margin-top:10px}
+.abs summary{cursor:pointer;color:var(--olive);font-weight:600;font-size:.88rem;width:max-content}
+.abs p{margin:8px 0 0;padding:12px 14px;background:var(--olive-soft);border-radius:10px;font-size:.92rem;line-height:1.6;color:var(--ink)}
+#about.on{padding-top:20px}
+[hidden]{display:none!important}
 
 /* nav: tabs left, name centre, tabs right */
 nav .navin{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:60px;padding:0 18px;gap:16px}
@@ -156,15 +163,15 @@ h3.also{font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:var(
 <nav><div class="navin">
   <div class="tabs left">
     <a href="#home">Home</a>
+    <a href="#about">About me</a>
     <a href="#education">Education</a>
     <a href="#experience">Experience</a>
-    <a href="#publications">Publications</a>
   </div>
   <a class="brand" href="#home">Samuel Darko Mintah</a>
   <div class="tabs right">
     <a href="#skills">Skills</a>
     <a href="#projects">Projects</a>
-    <a href="#talks">Talks &amp; awards</a>
+    <a href="#accomplishments">Accomplishments</a>
   </div>
 </div></nav>
 
@@ -187,13 +194,14 @@ h3.also{font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:var(
     <ellipse cx="203" cy="100" rx="9" ry="3.4" transform="rotate(40 203 100)"/><circle cx="194" cy="110" r="3" fill="#56603a"/></g>
   </svg></div>
   </div></div>
-  <div class="aboutme">
-    <h2>About me</h2>
-    <p>I am passionate about data and the stories it holds. I enjoy uncovering patterns, finding meaning in complexity, and transforming data into insights that inform decisions and drive real-world impact. I am results-driven, curious, and motivated by the opportunity to solve meaningful problems through data.</p>
-    <p>My work and life are grounded in integrity, honesty, hard work, and accountability. I believe in giving my best to everything I do, knowing that our actions matter, our efforts bear fruit, and the way we treat others leaves a lasting impression. I believe in leading by example, treating people with kindness, and letting my actions speak louder than my words. To me, character is defined not just by what we say, but by how we live and the impact we leave on others.</p>
-    <p>Beyond the screen, I enjoy spending time outdoors, playing soccer, volleyball, and tennis, and tending to my garden. These activities give me a balance between work and life, keep me curious, and remind me to make time for the things I enjoy.</p>
-    <p>Today, I bring this mindset to agricultural data science, with interests spanning genomics, computational biology, and data-driven approaches to agricultural challenges. I am always interested in opportunities to apply data science to meaningful problems and create lasting impact, particularly in research and industry.</p>
-    <a class="pill" href="#education">Find out more</a>
+  <div class="aboutme" style="text-align:center">
+    <p style="font-size:1.08rem">PhD candidate in Informatics at the University of Illinois Urbana-Champaign, working on
+    statistical genomics, pangenomes and predictive modeling for agricultural data.</p>
+    <div class="btns">
+      <a class="btn primary" href="#about">About me</a>
+      <a class="btn" href="#experience">Experience</a>
+      <a class="btn" href="#accomplishments">Accomplishments</a>
+    </div>
   </div>
   <div class="social">
     <h3>Social</h3>
@@ -201,6 +209,21 @@ h3.also{font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:var(
       <a href="https://www.linkedin.com/in/samuel-darko-mintah-922428180" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="4" fill="#0a66c2"/><rect x="6" y="10" width="2.6" height="8" fill="#fff"/><circle cx="7.3" cy="6.9" r="1.6" fill="#fff"/><path d="M10.6 10h2.5v1.2c.5-.8 1.4-1.4 2.7-1.4 2 0 3 1.2 3 3.6V18h-2.6v-4.2c0-1.1-.4-1.8-1.4-1.8s-1.6.7-1.6 1.8V18h-2.6z" fill="#fff"/></svg></a>
       <a href="https://github.com/sdmintah" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="#24292f"/><path d="M9.5 8.5 6 12l3.5 3.5M14.5 8.5 18 12l-3.5 3.5" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
       <a href="mailto:sammy96mintah@gmail.com" aria-label="Email" title="Email"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="#6b7440"/><rect x="6.5" y="8" width="11" height="8" rx="1.2" fill="none" stroke="#fff" stroke-width="1.5"/><path d="m6.8 8.6 5.2 4 5.2-4" fill="none" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="view" id="about">
+  <div class="aboutme">
+    <h2>About me</h2>
+    <p>I am passionate about data and the stories it holds. I enjoy uncovering patterns, finding meaning in complexity, and transforming data into insights that inform decisions and drive real-world impact. I am results-driven, curious, and motivated by the opportunity to solve meaningful problems through data.</p>
+    <p>My work and life are grounded in integrity, honesty, hard work, and accountability. I believe in giving my best to everything I do, knowing that our actions matter, our efforts bear fruit, and the way we treat others leaves a lasting impression. I believe in leading by example, treating people with kindness, and letting my actions speak louder than my words. To me, character is defined not just by what we say, but by how we live and the impact we leave on others.</p>
+    <p>Beyond the screen, I enjoy spending time outdoors, playing soccer, volleyball, and tennis, and tending to my garden. These activities give me a balance between work and life, keep me curious, and remind me to make time for the things I enjoy.</p>
+    <p>Today, I bring this mindset to agricultural data science, with interests spanning genomics, computational biology, and data-driven approaches to agricultural challenges. I am always interested in opportunities to apply data science to meaningful problems and create lasting impact, particularly in research and industry.</p>
+    <div class="btns" style="justify-content:flex-start">
+      <a class="btn primary" id="cvbtn" href="cv.pdf" download hidden>⬇ Download CV</a>
+      <a class="pill" href="#experience">See my experience</a>
     </div>
   </div>
 </section>
@@ -301,14 +324,17 @@ h3.also{font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:var(
   </div>
 </div></section>
 
-<!-- PUBLICATIONS -->
-<section class="view" id="publications"><div class="wrap">
-  <h2>Publications</h2>
+<!-- ACCOMPLISHMENTS -->
+<section class="view" id="accomplishments"><div class="wrap">
+  <h2>Accomplishments</h2>
+  <p class="sub">Publications, talks, awards and service.</p>
+  <h3 class="sec">Publications</h3>
   <ul class="pubs" style="margin-top:20px">
     <li><span class="t">Reference genome quality impacts variant discovery and population genomic inference in soybean.</span><span class="tag">Under review</span><br>
       <span class="m"><b>Mintah, S. D.</b>, Disney, R., Zhang, Z., Viana, J. P. G., Hernandez, A. G., Song, Q., &amp; Hudson, M. (2026). <i>The Plant Journal</i>.</span></li>
     <li><span class="t">Whole-genome assembly, annotation and analysis of soybean Pershing and Essex, and relevance as references for Pakistani founder soybean cultivars.</span><br>
-      <span class="m">Nadeem, M., <b>Mintah, S. D.</b>, Haider, W., &amp; Hudson, M. (2026). <i>The Plant Genome</i>, e70347. <a href="https://doi.org/10.1002/tpg2.70347">doi:10.1002/tpg2.70347</a></span></li>
+      <span class="m">Nadeem, M., <b>Mintah, S. D.</b>, Haider, W., &amp; Hudson, M. (2026). <i>The Plant Genome</i>, 19(4), e70347. <a href="https://doi.org/10.1002/tpg2.70347">doi:10.1002/tpg2.70347</a></span>
+      <details class="abs"><summary>Abstract</summary><p>High-quality reference genomes are essential for identifying key agronomic traits and accelerating marker-assisted breeding in economically vital crops. In this study, we report the high-quality de novo genome assemblies of soybean (<i>Glycine max</i> [L.] Merr.) varieties Pershing (PI548604) and Essex (PI548667), two public-domain cultivars from the United States Department of Agriculture (USDA) soybean germplasm collection that hold ongoing significance in soybean genetics. Utilizing PacBio sequencing technology, we generated chromosome-scale assemblies totaling 1.015 Gb for Pershing and 1.017 Gb for Essex, achieving exceptional scaffold N50 values of 51.61 and 51.21 Mb, respectively. Functional annotation identified 49,402 protein-coding genes in Pershing and 49,476 in Essex, with repetitive elements accounting for roughly 53% of both genomes. To demonstrate the utility of these new genomic resources, we performed a comparative single nucleotide polymorphism (SNP) analysis using the SoySNP50k dataset against three historically uncharacterized Pakistani cultivars (NARC-II, RAWAL-I, and SWAT-84) developed by the National Agricultural Research Center. The analysis revealed a strong genetic relationship between the Pakistani lines and the new US public variety reference genomes. Consequently, these newly established Pershing and Essex reference genomes provide a critical, highly relevant framework for resolving the genetic architecture of related international germplasm and accelerating targeted soybean variety improvements globally.</p></details></li>
   </ul>
   <p class="note">Acknowledged for statistical analysis (genetic variability, heritability, trait associations, gene action) in four studies of kola and robusta coffee:</p>
   <ul class="pubs">
@@ -321,12 +347,8 @@ h3.also{font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:var(
     <li><span class="t">Exploring genetic variability in robusta coffee (<i>Coffea canephora</i>) for berry and bean attributes.</span><br>
       <span class="m">Akpertey, A., Anokye, E., &amp; Adu-Gyamfi, P. K. K. (2026). <i>Journal of Crop Improvement</i>. <a href="https://doi.org/10.1080/15427528.2026.2707469">doi:10.1080/15427528.2026.2707469</a></span></li>
   </ul>
-</div></section>
-
-<!-- TALKS & AWARDS -->
-<section class="view" id="talks"><div class="wrap">
-  <h2>Talks, awards &amp; service</h2>
-  <div class="grid" style="margin-top:20px">
+  <h3 class="sec">Talks, awards &amp; service</h3>
+  <div class="grid">
     <div class="card"><h3>Talks</h3>
       <p><b>Invited talk, PAG34 (Jan 2027) and ICLGG (Dec 2026):</b> The Soybean Pangenome Project: progress and
       the case for moving beyond a single reference.</p>
@@ -381,6 +403,7 @@ h3.also{font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:var(
     window.scrollTo(0,0);
   }
   addEventListener('hashchange',show);show();
+  fetch('cv.pdf',{method:'HEAD'}).then(function(r){if(r.ok)document.getElementById('cvbtn').hidden=false;}).catch(function(){});
 })();
 </script>
 </body>
