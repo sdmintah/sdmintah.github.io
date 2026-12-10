@@ -129,7 +129,7 @@ nav .tabs.right{justify-content:flex-end;margin:0}
 .photo{width:230px;height:290px;border-radius:6px;background:#fffef9;border:1px solid var(--line);box-shadow:0 14px 34px rgba(60,66,40,.18);display:flex;align-items:center;justify-content:center;overflow:hidden}
 .photo img{width:100%;height:100%;object-fit:cover}
 .photo .dove{width:180px;margin:0}
-.aboutme{max-width:640px;margin:56px auto 0;padding:0 22px}
+.aboutme{max-width:760px;margin:56px auto 0;padding:0 22px}
 .aboutme h2{font-size:1.6rem}
 .aboutme p{color:var(--mute);margin:0 0 18px}
 .pill{display:inline-block;border:2px solid var(--ink);border-radius:999px;padding:6px 18px;color:var(--ink);text-decoration:none;font-weight:600;font-size:.9rem}
@@ -164,14 +164,13 @@ h3.also{font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:var(
   <div class="tabs left">
     <a href="#home">Home</a>
     <a href="#about">About me</a>
-    <a href="#education">Education</a>
     <a href="#experience">Experience</a>
+    <a href="#accomplishments">Accomplishments</a>
   </div>
   <a class="brand" href="#home">Samuel Darko Mintah</a>
   <div class="tabs right">
     <a href="#skills">Skills</a>
     <a href="#projects">Projects</a>
-    <a href="#accomplishments">Accomplishments</a>
   </div>
 </div></nav>
 
@@ -221,23 +220,19 @@ h3.also{font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:var(
     <p>My work and life are grounded in integrity, honesty, hard work, and accountability. I believe in giving my best to everything I do, knowing that our actions matter, our efforts bear fruit, and the way we treat others leaves a lasting impression. I believe in leading by example, treating people with kindness, and letting my actions speak louder than my words. To me, character is defined not just by what we say, but by how we live and the impact we leave on others.</p>
     <p>Beyond the screen, I enjoy spending time outdoors, playing soccer, volleyball, and tennis, and tending to my garden. These activities give me a balance between work and life, keep me curious, and remind me to make time for the things I enjoy.</p>
     <p>Today, I bring this mindset to agricultural data science, with interests spanning genomics, computational biology, and data-driven approaches to agricultural challenges. I am always interested in opportunities to apply data science to meaningful problems and create lasting impact, particularly in research and industry.</p>
-    <div class="btns" style="justify-content:flex-start">
-      <a class="btn primary" id="cvbtn" href="cv.pdf" download hidden>⬇ Download CV</a>
-      <a class="pill" href="#experience">See my experience</a>
-    </div>
-  </div>
-</section>
-
-<!-- EDUCATION -->
-<section class="view" id="education"><div class="wrap">
-  <h2>Education</h2>
-  <div class="tl" style="margin-top:20px">
+    <h2 style="margin-top:34px">Education</h2>
+  <div class="tl" style="margin-top:10px">
     <div class="item"><div class="when">Fall 2022 – May 2027 (expected)</div><div>
       <h3>PhD, Informatics</h3><div class="org">University of Illinois Urbana-Champaign</div></div></div>
     <div class="item"><div class="when">Sep 2016 – Jun 2020</div><div>
       <h3>BSc, Biological Sciences</h3><div class="org">Kwame Nkrumah University of Science and Technology (KNUST), Kumasi, Ghana</div></div></div>
   </div>
-</div></section>
+    <div class="btns" style="justify-content:flex-start;margin-top:26px">
+      <a class="btn primary" id="cvbtn" href="cv.pdf" download hidden>⬇ Download CV</a>
+      <a class="pill" href="#experience">See my experience</a>
+    </div>
+  </div>
+</section>
 
 <!-- EXPERIENCE -->
 <section class="view" id="experience"><div class="wrap">
@@ -250,7 +245,7 @@ h3.also{font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:var(
         <li>Conduct genome assembly and structural/functional annotation, including repeat annotation and gene model prediction, to generate high-quality genomic resources.</li>
         <li>Evaluated three reference genome assemblies on 41 soybean genomes, measuring how reference choice affects variant discovery, relatedness, population structure and heritability.</li>
         <li>Evaluate 1,419 genome-wide association (GWAS) analyses (43 traits, 11 marker sets, 3 models) and 440 heritability estimates to test how the choice of reference genome changes which loci are found.</li>
-        <li>Build genomic prediction models (GBLUP/rrBLUP, mixed linear models) that integrate genotypic and multi-environment phenotypic data to predict trait performance and evaluate genotype-by-environment interactions, assessing accuracy through cross-validation.</li>
+        <li>Integrate genotypic and phenotypic datasets to evaluate genotype-by-environment interactions and trait performance across environments.</li>
         <li>Design reproducible R (tidyverse, data.table) and Python (pandas, scikit-learn) pipelines on HPC (Linux/Bash, Docker) for population-scale sequencing data, including SNP, structural variant (SV) and presence/absence variation (PAV) detection and integration.</li>
         <li>Collaborate with partners at 20+ institutions, including the DOE Joint Genome Institute, HudsonAlpha, the Danforth Center, USDA-ARS, and breeders in Africa, Canada, and Korea, translating biological questions into scalable computational workflows.</li>
         <li>Generate and analyze RNA-seq data from 900+ soybean tissue samples, from experimental design through differential expression, to support pangenome gene annotation.</li>
@@ -280,8 +275,8 @@ h3.also{font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:var(
     </div>
     <div class="skill">
       <div class="hd"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="4" y1="20" x2="20" y2="20"/><rect x="5" y="11" width="3" height="7"/><rect x="10.5" y="6" width="3" height="12"/><rect x="16" y="9" width="3" height="9"/></svg></span><h3>Statistics &amp; machine learning</h3></div>
-      <p class="use">1,419 GWAS analyses, 440 heritability estimates, genomic prediction and clinical classification models.</p>
-      <div class="chips"><span class="chip core">GWAS</span><span class="chip core">Mixed models</span><span class="chip core">Heritability</span><span class="chip core">GBLUP / rrBLUP</span><span class="chip">Cross-validation</span><span class="chip">Logistic regression</span><span class="chip">Random forests</span><span class="chip">Clustering</span><span class="chip">Computer vision</span></div>
+      <p class="use">1,419 GWAS analyses, 440 heritability estimates and clinical classification models.</p>
+      <div class="chips"><span class="chip core">GWAS</span><span class="chip core">Mixed models</span><span class="chip core">Heritability</span><span class="chip">Cross-validation</span><span class="chip">Logistic regression</span><span class="chip">Random forests</span><span class="chip">Clustering</span><span class="chip">Computer vision</span></div>
     </div>
     <div class="skill">
       <div class="hd"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3c0 6 10 6 10 12s-10 6-10 6"/><path d="M17 3c0 6-10 6-10 12"/><line x1="8.5" y1="6" x2="15.5" y2="6"/><line x1="8.5" y1="18" x2="15.5" y2="18"/><line x1="10" y1="10.5" x2="14" y2="10.5"/></svg></span><h3>Genomics</h3></div>
