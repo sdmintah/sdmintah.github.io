@@ -398,7 +398,12 @@ h3.also{font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:var(
     window.scrollTo(0,0);
   }
   addEventListener('hashchange',show);show();
-  fetch('cv.pdf',{method:'HEAD'}).then(function(r){if(r.ok)document.getElementById('cvbtn').hidden=false;}).catch(function(){});
+  /* CV button: prefer cv.pdf, fall back to cv.docx; stays hidden if neither exists */
+  (function(){var b=document.getElementById('cvbtn');
+    function tryFile(list){if(!list.length)return;var f=list[0];
+      fetch(f,{method:'HEAD'}).then(function(r){if(r.ok){b.href=f;b.setAttribute('download','Samuel_Darko_Mintah_CV'+f.slice(f.lastIndexOf('.')));b.hidden=false;}else tryFile(list.slice(1));})
+      .catch(function(){tryFile(list.slice(1));});}
+    tryFile(['cv.pdf','cv.docx']);})();
 })();
 </script>
 </body>
