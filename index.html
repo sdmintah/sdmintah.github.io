@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Samuel Darko Mintah · Data science for agricultural genomics</title>
+<meta name="description" content="Samuel Darko Mintah, PhD candidate in Informatics at the University of Illinois Urbana-Champaign: statistical genomics, pangenomes, predictive modeling and reproducible R/Python pipelines for agricultural data.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+:root{
+  --bg:#f7f5ef; --surface:#ffffff; --ink:#1f2a22; --mute:#5d6a60; --line:#e3e0d6;
+  --accent:#2f6b45; --accent-soft:#e6efe7; --gold:#b98a1e;
+  --display:"Fraunces",Georgia,serif; --body:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#111613; --surface:#18201b; --ink:#e7ece8; --mute:#9aa79e; --line:#2a342d;
+  --accent:#7cc48f; --accent-soft:#1e2c22; --gold:#e3bb57;
+}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--body)}
+a{color:var(--accent)}
+.wrap{max-width:980px;margin:0 auto;padding:0 22px}
+
+/* nav */
+nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:16px}
+nav .brand{font-family:var(--display);font-weight:700;font-size:1.15rem;color:var(--ink);text-decoration:none}
+nav ul{display:flex;gap:18px;list-style:none;margin:0;padding:0;font-size:.93rem}
+nav ul a{color:var(--mute);text-decoration:none}
+nav ul a:hover{color:var(--accent)}
+@media (max-width:760px){nav ul{display:none}}
+
+/* hero */
+header.hero{padding:72px 0 48px}
+.hero .wrap{display:grid;grid-template-columns:auto 1fr;gap:32px;align-items:center}
+.mono{width:132px;height:132px;border-radius:50%;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;font:700 3rem var(--display)}
+.hero h1{font-family:var(--display);font-size:clamp(2rem,5vw,3rem);line-height:1.1;margin:0 0 10px}
+.hero .lead{font-size:1.12rem;color:var(--mute);margin:0 0 18px;max-width:60ch}
+.badges{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.badge{font-size:.85rem;padding:4px 12px;border-radius:999px;background:var(--accent-soft);color:var(--accent);font-weight:600}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-block;padding:9px 16px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--ink);text-decoration:none;font-weight:600;font-size:.93rem}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+@media (prefers-color-scheme:dark){.btn.primary{color:#0f1511}}
+@media (max-width:600px){.hero .wrap{grid-template-columns:1fr}.mono{width:96px;height:96px;font-size:2.2rem}}
+
+/* sections */
+section{padding:44px 0;border-top:1px solid var(--line)}
+h2{font-family:var(--display);font-size:1.8rem;margin:0 0 6px}
+.sub{color:var(--mute);margin:0 0 26px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px}
+.card h3{margin:0 0 8px;font-size:1.06rem}
+.card p{margin:0;color:var(--mute);font-size:.95rem}
+.stat{font:700 1.9rem var(--display);color:var(--accent);line-height:1;margin-bottom:6px}
+.chips{display:flex;flex-wrap:wrap;gap:7px}
+.chip{font-size:.86rem;padding:5px 11px;border-radius:8px;background:var(--surface);border:1px solid var(--line)}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.skills h3{font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);margin:0 0 8px}
+
+/* project feature */
+.feature{display:grid;grid-template-columns:1.1fr 1fr;gap:24px;align-items:center}
+.feature img{width:100%;border-radius:14px;border:1px solid var(--line);background:#fff}
+.award{display:inline-block;background:#fff4d6;color:#6b4e00;border:1px solid #f0d58a;border-radius:999px;padding:3px 12px;font-weight:600;font-size:.85rem;margin-bottom:10px}
+@media (max-width:760px){.feature{grid-template-columns:1fr}}
+
+/* timeline */
+.tl{display:grid;gap:18px}
+.tl .item{display:grid;grid-template-columns:170px 1fr;gap:18px}
+.tl .when{color:var(--mute);font-size:.9rem;padding-top:2px}
+.tl h3{margin:0;font-size:1.05rem}
+.tl .org{color:var(--mute);font-size:.93rem;margin-bottom:6px}
+.tl ul{margin:0;padding-left:18px;color:var(--ink);font-size:.95rem}
+.tl li{margin:3px 0}
+@media (max-width:640px){.tl .item{grid-template-columns:1fr;gap:2px}}
+
+/* publications */
+.pubs{display:grid;gap:14px;padding:0;list-style:none;margin:0}
+.pubs li{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px;font-size:.95rem}
+.pubs .t{font-weight:600}
+.pubs .m{color:var(--mute);font-size:.9rem}
+.tag{font-size:.75rem;font-weight:700;padding:2px 8px;border-radius:6px;background:var(--accent-soft);color:var(--accent);margin-left:6px;white-space:nowrap}
+.note{color:var(--mute);font-size:.92rem;margin:22px 0 10px}
+
+footer{padding:40px 0 60px;border-top:1px solid var(--line);color:var(--mute);font-size:.9rem}
+.contact{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 22px}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a class="brand" href="#top">Samuel D. Mintah</a>
+  <ul>
+    <li><a href="#research">Research</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#publications">Publications</a></li>
+    <li><a href="#talks">Talks &amp; awards</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</div></nav>
+
+<header class="hero" id="top"><div class="wrap">
+  <div class="mono" aria-hidden="true">SM</div>
+  <div>
+    <h1>Samuel Darko Mintah</h1>
+    <p class="lead">PhD candidate in Informatics at the University of Illinois Urbana-Champaign. I'm a data
+    scientist working on statistical genomics, predictive modeling and reproducible R/Python pipelines for
+    agricultural data.</p>
+    <div class="badges">
+      <span class="badge">Pangenomics</span><span class="badge">GWAS &amp; heritability</span>
+      <span class="badge">Genomic prediction</span><span class="badge">Machine learning</span>
+      <span class="badge">Open to industry roles</span>
+    </div>
+    <div class="btns">
+      <a class="btn primary" href="#contact">Get in touch</a>
+      <a class="btn" href="https://www.linkedin.com/in/samuel-darko-mintah-922428180">LinkedIn</a>
+      <a class="btn" href="https://github.com/sdmintah">GitHub</a>
+    </div>
+  </div>
+</div></header>
+
+<section id="about"><div class="wrap">
+  <h2>About</h2>
+  <p>I lead the soybean pangenome project at Illinois, where I work with data from more than
+  400 genomes. My work turns large sequencing datasets into answers breeders can use: which variants are real,
+  which ones matter for traits, and how much a choice like the reference genome changes the conclusions. The
+  pipelines I build run on HPC and serve partners at more than 20 institutions, including the DOE Joint Genome
+  Institute, HudsonAlpha, the Danforth Center, USDA-ARS, and breeders in Africa, Canada and Korea.</p>
+  <p>I expect to finish my PhD in May 2027. Before Illinois, I earned a BSc in Biological Sciences at KNUST in
+  Ghana and analysed field trials at the Cocoa Research Institute of Ghana.</p>
+</div></section>
+
+<section id="research"><div class="wrap">
+  <h2>Research highlights</h2>
+  <p class="sub">Selected results from my PhD work.</p>
+  <div class="grid">
+    <div class="card"><div class="stat">400+</div><h3>Soybean pangenome</h3>
+      <p>Lead the project and helped select more than half of the lines in the core panel that represents the
+      species' diversity. Validated 23 high-quality genome assemblies for the panel.</p></div>
+    <div class="card"><div class="stat">+8%</div><h3>Pangenome-graph methods</h3>
+      <p>Built and compared two pangenome-graph methods across 21 genomes. PGGB captured 8% more variants than
+      Minigraph-Cactus (BUSCO 99.7%).</p></div>
+    <div class="card"><div class="stat">~26%</div><h3>Reference genome quality</h3>
+      <p>Showed that an outdated reference inflated structural-variant calls by about 26% and nearly doubled
+      duplication calls across 41 genomes, while population-level conclusions held (Procrustes r ≥ 0.99).</p></div>
+    <div class="card"><div class="stat">17 → 4</div><h3>Robust GWAS</h3>
+      <p>Ran GWAS and heritability estimation on 40+ traits. A 27-scenario robustness test (3 references × 3
+      marker sets × 3 models) narrowed 17 significant structural variants to 4 credible loci and flagged 9 as
+      genotyping artifacts.</p></div>
+    <div class="card"><div class="stat">G×E</div><h3>Genomic prediction</h3>
+      <p>Genomic prediction models (GBLUP/rrBLUP, mixed linear models) that combine genotypes with
+      multi-environment phenotypes, with accuracy assessed by cross-validation.</p></div>
+    <div class="card"><div class="stat">900+</div><h3>RNA-seq for annotation</h3>
+      <p>Generated and analysed RNA-seq from more than 900 soybean tissue samples, from experimental design
+      to differential expression, to support pangenome gene annotation.</p></div>
+  </div>
+</div></section>
+
+<section id="projects"><div class="wrap">
+  <h2>Projects</h2>
+  <p class="sub">Applied data science outside genomics.</p>
+  <div class="feature card">
+    <a href="https://sdmintah.github.io/HerdStart/"><img src="https://sdmintah.github.io/HerdStart/docs/img/mockup.png" alt="The HerdStart app on a phone and a tablet"></a>
+    <div>
+      <span class="award">🥈 2nd place, Livestock &amp; Animal Systems</span>
+      <h3>HerdStart: AI herd monitoring</h3>
+      <p>Built with a four-person team at the CDA Precision &amp; Digital Agriculture Hackathon (November 2026).
+      The app combines computer vision on barn-camera images with sensor data, so farmers get a short daily list
+      of animals likely to need care. It was later extended with an animal-insurance feature.</p>
+      <div class="btns" style="margin-top:14px">
+        <a class="btn primary" href="https://sdmintah.github.io/HerdStart/">▶ Live demo</a>
+        <a class="btn" href="https://github.com/sdmintah/HerdStart">Code</a>
+      </div>
+    </div>
+  </div>
+  <div class="grid" style="margin-top:16px">
+    <div class="card"><h3>Machine learning for clinical disease classification</h3>
+      <p>Course project (CPSC 499, UIUC, December 2024). On a 60,000-record clinical dataset, compared logistic
+      regression, decision trees, random forests and k-means with stratified 5-fold cross-validation, reaching
+      test ROC-AUC of 0.96–0.999. Included feature ranking, interaction terms and resampling for class
+      imbalance.</p></div>
+  </div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+  <h2>Skills</h2>
+  <div class="skills">
+    <div><h3>Languages &amp; tools</h3><div class="chips">
+      <span class="chip">R (tidyverse, data.table)</span><span class="chip">Python (pandas, scikit-learn)</span>
+      <span class="chip">Linux / Bash</span><span class="chip">HPC &amp; SLURM</span><span class="chip">Docker</span>
+      <span class="chip">Git</span></div></div>
+    <div><h3>Statistics &amp; ML</h3><div class="chips">
+      <span class="chip">GWAS</span><span class="chip">Heritability</span><span class="chip">GBLUP / rrBLUP</span>
+      <span class="chip">Mixed models</span><span class="chip">Cross-validation</span>
+      <span class="chip">Random forests</span><span class="chip">Computer vision</span></div></div>
+    <div><h3>Genomics</h3><div class="chips">
+      <span class="chip">Pangenome graphs (PGGB, Minigraph-Cactus)</span><span class="chip">Structural variants</span>
+      <span class="chip">Genome assembly QC</span><span class="chip">RNA-seq</span>
+      <span class="chip">Comparative genomics</span></div></div>
+  </div>
+</div></section>
+
+<section id="experience"><div class="wrap">
+  <h2>Experience &amp; education</h2>
+  <div class="tl" style="margin-top:20px">
+    <div class="item"><div class="when">Aug 2023 – present</div><div>
+      <h3>Graduate Research Assistant</h3><div class="org">PhD Informatics, University of Illinois Urbana-Champaign</div>
+      <ul><li>Soybean pangenome, structural variants, GWAS and genomic prediction (see Research highlights).</li>
+      <li>Comparative genomics of an emerging soybean pathogen.</li></ul></div></div>
+    <div class="item"><div class="when">Aug 2022 – Aug 2023</div><div>
+      <h3>Graduate Research Assistant</h3><div class="org">Department of Crop Sciences, University of Illinois Urbana-Champaign</div>
+      <ul><li>Identified genomic regions and candidate genes for disease resistance and yield-related traits.</li>
+      <li>Ran disease phenotyping for Sclerotinia stem rot, red crown rot and sudden death syndrome.</li></ul></div></div>
+    <div class="item"><div class="when">Oct 2020 – Aug 2021</div><div>
+      <h3>National Service Personnel</h3><div class="org">Cocoa Research Institute of Ghana, Plant Pathology Division</div>
+      <ul><li>Analysed fungicide-efficacy trials; the evidence supported product approval for market.</li>
+      <li>Assessed disease incidence, severity and variety performance across field trials.</li></ul></div></div>
+    <div class="item"><div class="when">2022 – May 2027 (expected)</div><div>
+      <h3>PhD, Informatics</h3><div class="org">University of Illinois Urbana-Champaign</div></div></div>
+    <div class="item"><div class="when">2016 – 2020</div><div>
+      <h3>BSc, Biological Sciences</h3><div class="org">Kwame Nkrumah University of Science and Technology (KNUST), Kumasi, Ghana</div></div></div>
+  </div>
+</div></section>
+
+<section id="publications"><div class="wrap">
+  <h2>Publications</h2>
+  <ul class="pubs" style="margin-top:20px">
+    <li><span class="t">Reference genome quality impacts variant discovery and population genomic inference in soybean.</span><span class="tag">In press</span><br>
+      <span class="m"><b>Mintah, S. D.</b>, Disney, R., Zhang, Z., Viana, J. P. G., Hernandez, A. G., Song, Q., &amp; Hudson, M. (2026). <i>The Plant Journal</i>.</span></li>
+    <li><span class="t">Whole-genome assembly, annotation and analysis of soybean Pershing and Essex, and relevance as references for Pakistani founder soybean cultivars.</span><br>
+      <span class="m">Nadeem, M., <b>Mintah, S. D.</b>, Haider, W., &amp; Hudson, M. (2026). <i>The Plant Genome</i>, e70347. <a href="https://doi.org/10.1002/tpg2.70347">doi:10.1002/tpg2.70347</a></span></li>
+  </ul>
+  <p class="note">Acknowledged for statistical analysis (genetic variability, heritability, trait associations, gene action):</p>
+  <ul class="pubs">
+    <li><span class="t">Combining ability and gene action analysis for growth and precocity in kola (<i>Cola nitida</i>).</span><br>
+      <span class="m">Akpertey, A., Adu-Gyamfi, P. K. K., Anokye, E., Arthur, A., &amp; Nyadanu, D. (2026). <i>Euphytica</i>, 222(1). <a href="https://doi.org/10.1007/s10681-025-03666-6">doi:10.1007/s10681-025-03666-6</a></span></li>
+    <li><span class="t">Deciphering genetic variability and trait associations in <i>Coffea canephora</i>: insights from half-sib family field assessment.</span><br>
+      <span class="m">Akpertey, A., Anokye, E., &amp; Adu-Gyamfi, P. K. K. (2026). <i>International Journal of Agronomy</i>, 2026(1). <a href="https://doi.org/10.1155/ioa/4015247">doi:10.1155/ioa/4015247</a></span></li>
+  </ul>
+</div></section>
+
+<section id="talks"><div class="wrap">
+  <h2>Talks, awards &amp; service</h2>
+  <div class="grid" style="margin-top:20px">
+    <div class="card"><h3>Talks</h3>
+      <p><b>Invited talk, PAG34 (Jan 2027) and ICLGG (Dec 2026):</b> The Soybean Pangenome Project: progress and
+      the case for moving beyond a single reference.</p>
+      <p style="margin-top:8px"><b>Soybean Breeders' Workshop (2025, 2026):</b> reference genome updates and
+      structural-variant discovery; structural variants in GWAS models.</p></div>
+    <div class="card"><h3>Awards</h3>
+      <p>ICLGG 2026 Travel Award (Dec 2026)<br>
+      2nd place, Livestock &amp; Animal Systems, CDA Digital Agriculture Hackathon (Nov 2026)<br>
+      Conference Travel Funding Award ($1,000), Informatics PhD Program, UIUC (Fall 2026)</p></div>
+    <div class="card"><h3>Mentorship &amp; outreach</h3>
+      <p>Mentee, Bayer B4U Mentorship Program (2026 cohort)<br>
+      Mentor, Illinois Science and Technology Coalition Mentor Matching Engine (2024–2026)<br>
+      Presenter, Engineering Open House, Center for Digital Agriculture, UIUC (April 2024)</p></div>
+  </div>
+</div></section>
+
+<footer id="contact"><div class="wrap">
+  <h2 style="color:var(--ink)">Contact</h2>
+  <p>I'm open to industry roles in genomics and data science. The best way to reach me is by email or LinkedIn.</p>
+  <div class="contact">
+    <a class="btn primary" href="mailto:sammy96mintah@gmail.com">✉ sammy96mintah@gmail.com</a>
+    <a class="btn" href="https://www.linkedin.com/in/samuel-darko-mintah-922428180">LinkedIn</a>
+    <a class="btn" href="https://github.com/sdmintah">GitHub</a>
+  </div>
+  <p>© 2026 Samuel Darko Mintah</p>
+</div></footer>
+
+</body>
+</html>
